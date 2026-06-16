@@ -1,0 +1,2 @@
+kafka-python==2.2.15
+prometheus-client==0.22.0
